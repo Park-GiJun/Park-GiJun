@@ -62,7 +62,16 @@ GitHub 잔디에 잡히지 않는 비공개 · 개인 Git 서버 커밋까지 �
 
 | 프로젝트 | 무엇 | 기술 |
 |---|---|---|
+| commerce-server | 모의 커머스 MSA · Kafka 사가 | Kotlin · Spring Boot 4 · WebFlux · Exposed R2DBC · Kafka |
 | lab-server | 홈서버 통합 대시보드 · 개인 MCP 서버 · 블로그 | Kotlin · WebFlux · Exposed R2DBC · Kotlin Multiplatform |
+| homeserver-infra | 홈서버 공용 인프라 · CI · nginx 를 코드로 | Docker Compose · Jenkins · nginx |
+| herdr-custom | Herdr 터미널 앱에 입힌 디자인 시스템 · mod | TypeScript |
+
+### 지난 프로젝트
+
+| 프로젝트 | 무엇 | 기술 |
+|---|---|---|
+| trading-server | 매칭엔진이 가격을 만드는 가상 주식 거래소 | Kotlin · Spring Boot · Kafka |
 | fds-service | 결제 이상거래 탐지(FDS) MSA | Kotlin · Spring Boot · Kafka |
 | [lol-event](https://github.com/Park-GiJun/lol-event) | LoL 내전 기록 수집 · 통계 | Kotlin · Rust |
 | [wms-server](https://github.com/Park-GiJun/wms-server) | 가상 창고관리(WMS) 백엔드 | Kotlin · Spring Cloud · 헥사고날 + CQRS |
@@ -78,4 +87,4 @@ GitHub 잔디에 잡히지 않는 비공개 · 개인 Git 서버 커밋까지 �
 | 데이터 | PostgreSQL · Oracle · MySQL · Redis · Kafka |
 | 운영 | Docker · Jenkins · Grafana · Prometheus · Loki |
 
-<sub>그림은 홈서버 옆 LLM 장비의 FLUX 로 그렸습니다 · 항해 플러스 백엔드 수료 · 카드는 <code>lab-server</code> 가 10분마다 새로 그립니다. 회사 업무는 이름 없이 시간만 합쳐 보여 줍니다.</sub>
+<sub>그림은 홈서버 옆 LLM 장비의 FLUX 로 그렸습니다 · 항해 플러스 백엔드 수료 · 카드는 <code>lab-server</code> 가 10분마다 새로 그립니다. 카드에는 위 표의 개인 프로젝트만 들어가고 회사 업무는 담지 않습니다.</sub>
