@@ -62,7 +62,7 @@ GitHub 잔디에 잡히지 않는 비공개 · 개인 Git 서버 커밋까지 �
 
 | 프로젝트 | 무엇 | 기술 |
 |---|---|---|
-| commerce-server | 모의 커머스 MSA · Kafka 사가 | Kotlin · Spring Boot 4 · WebFlux · Exposed R2DBC · Kafka |
+| [commerce-server](https://github.com/Park-GiJun/commerce-server) | 모의 커머스 MSA · Kafka 사가 | Kotlin · Spring Boot 4 · WebFlux · Exposed R2DBC · Kafka |
 | lab-server | 홈서버 통합 대시보드 · 개인 MCP 서버 · 블로그 | Kotlin · WebFlux · Exposed R2DBC · Kotlin Multiplatform |
 | homeserver-infra | 홈서버 공용 인프라 · CI · nginx 를 코드로 | Docker Compose · Jenkins · nginx |
 | herdr-custom | Herdr 터미널 앱에 입힌 디자인 시스템 · mod | TypeScript |
