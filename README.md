@@ -71,8 +71,8 @@ GitHub 잔디에 잡히지 않는 비공개 · 개인 Git 서버 커밋까지 �
 
 | 프로젝트 | 무엇 | 기술 |
 |---|---|---|
-| trading-server | 매칭엔진이 가격을 만드는 가상 주식 거래소 | Kotlin · Spring Boot · Kafka |
-| fds-service | 결제 이상거래 탐지(FDS) MSA | Kotlin · Spring Boot · Kafka |
+| [trading-server](https://github.com/Park-GiJun/trading-server) | 매칭엔진이 가격을 만드는 가상 주식 거래소 | Kotlin · Spring Boot · Kafka |
+| [fds-service](https://github.com/Park-GiJun/fds-service) | 결제 이상거래 탐지(FDS) MSA | Kotlin · Spring Boot · Kafka |
 | [lol-event](https://github.com/Park-GiJun/lol-event) | LoL 내전 기록 수집 · 통계 | Kotlin · Rust |
 | [wms-server](https://github.com/Park-GiJun/wms-server) | 가상 창고관리(WMS) 백엔드 | Kotlin · Spring Cloud · 헥사고날 + CQRS |
 | [ticket-server](https://github.com/Park-GiJun/ticket-server) | 티켓 예매 서버 | Kotlin · Spring Cloud · 헥사고날 + CQRS |
